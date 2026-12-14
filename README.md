@@ -5,11 +5,6 @@ An integrated deep learning framework for optimizing photovoltaic (PV) system ma
 - **SeqTransGRU**: a hybrid Transformer Encoder + GRU model for solar energy yield (time series) forecasting.
 - **InceptResStack**: a stacked ensemble of ResNet50V2 and InceptionResNetV2 for solar panel fault classification from images.
 
-> Capstone project, Vellore Institute of Technology (VIT)
-
-**Authors:** Kirit Govindaraja Pillai (20BCE2404), Pranav S (20BCE2803)
-**Guide:** Prof. Siva Sankari S
-
 ---
 
 ## Table of Contents
